@@ -1,0 +1,38 @@
+/* variables.css — REEMPLAZAR COMPLETO */
+:root {
+  --color-primary: #e8ff00; /* Amarillo para fondos oscuros/badges */
+  --color-primary-dark: #c8dc00;
+  --color-primary-text: #1a1a1a; /* Texto sobre fondo amarillo */
+  --color-accent-light: #1a1a1a; /* NEGRO: Reemplaza amarillo en textos sobre fondo blanco (Modo Claro) */
+  
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f5f5f5;
+  --color-bg-card: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-header-bg: #1a1a1a;
+  --color-header-text: #ffffff;
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+  --font-family: 'Inter', sans-serif;
+  --border-radius: 8px;
+  --border-radius-lg: 16px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+  --transition: all 0.2s ease;
+  --header-height: 64px;
+}
+
+[data-theme="dark"] {
+  --color-accent-light: var(--color-primary); /* En oscuro vuelve a ser amarillo */
+  --color-bg: #0d0d0d;
+  --color-bg-secondary: #1a1a1a;
+  --color-bg-card: #1f1f1f;
+  --color-text: #f5f5f5;
+  --color-text-muted: #9ca3af;
+  --color-border: #2d2d2d;
+  --color-header-bg: #000000;
+}
